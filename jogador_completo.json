@@ -1,0 +1,43 @@
+{
+    "modo": "automatico",
+    "build": {},
+    "nome_extra": "Sadio Mané",
+    "style_texts": [
+        "Prolific Winger"
+    ],
+    "player_image": "/images/efootball24/players/89137029898200_l.webp",
+    "overall_icon": "https://efootballhub.net/images/field.png",
+    "atributos": {
+        "Offensive Awareness": "92",
+        "Ball Control": "94",
+        "Dribbling": "95",
+        "Tight Possession": "93",
+        "Low Pass": "80",
+        "Lofted Pass": "75",
+        "Finishing": "86",
+        "Heading": "67",
+        "Place Kicking": "72",
+        "Curl": "67",
+        "Defensive Awareness": "50",
+        "Defensive Engagement": "60",
+        "Tackling": "53",
+        "Aggression": "67",
+        "Goalkeeping": "41",
+        "Gk Catching": "41",
+        "GK Parrying": "41",
+        "GK Reflexes": "41",
+        "GK Reach": "41",
+        "Speed": "90",
+        "Acceleration": "94",
+        "Kicking Power": "91",
+        "Jump": "69",
+        "Physical Contact": "77",
+        "Balance": "92",
+        "Stamina": "82",
+        "Possession Game": "99",
+        "Quick Counter": "99",
+        "Long Ball Counter": "99",
+        "Out Wide": "99",
+        "Long Ball": "99"
+    }
+}

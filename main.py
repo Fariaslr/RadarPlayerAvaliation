@@ -6,7 +6,7 @@ import matplotlib.pyplot as plt
 
 
 # Carregar arquivo
-doc = load("Ficha Matteo Darmian.ods")
+doc = load("Ficha Bryan Mbeumo.ods")
 table = doc.spreadsheet.getElementsByType(Table)[0]
 
 stats = {}
@@ -80,7 +80,7 @@ for angle, value in zip(angles[:-1], values[:-1]):
     )
 
 
-ax.set_title("Matteo Darmian – Radar Stats", color="black", pad=20)
+ax.set_title("Ficha Bryan Mbeumo – Radar Stats", color="black", pad=20)
 
-plt.savefig("darmian_radar.png", dpi=300, bbox_inches="tight")
+plt.savefig("Bryan Mbuemo.png", dpi=300, bbox_inches="tight")
 plt.show()
