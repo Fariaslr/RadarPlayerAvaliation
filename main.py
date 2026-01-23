@@ -187,7 +187,7 @@ def gerar_grafico(player_name, atributos_str):
 
     # --- SALVANDO A IMAGEM NA PASTA ASSETS ---
     caminho_imagem = os.path.join(PASTA_IMAGENS, f"Radar_{safe_name}.png")
-    plt.savefig(caminho_imagem, dpi=300, bbox_inches="tight")
+    plt.savefig(caminho_imagem, dpi=300, bbox_inches="tight",transparent=True)
     print(f"🖼️  Gráfico salvo em: {caminho_imagem}")
     
     # --- SALVANDO O JSON NA PASTA DATA ---
