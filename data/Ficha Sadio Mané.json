@@ -1,7 +1,6 @@
 {
-    "modo": "automatico",
-    "build": {},
-    "atributos": {
+    "nome": "Sadio Mané",
+    "atributos_raw": {
         "Offensive Awareness": "92",
         "Ball Control": "94",
         "Dribbling": "95",
@@ -34,5 +33,12 @@
         "Out Wide": "99",
         "Long Ball": "99"
     },
-    "nome": "Desconhecido"
+    "medias_radar": {
+        "DRI": 93.5,
+        "PAS": 73.5,
+        "SHO": 83.33333333333333,
+        "VEL": 92.0,
+        "DEF": 59.4,
+        "FIS": 76.0
+    }
 }
